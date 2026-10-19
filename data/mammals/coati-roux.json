@@ -1,5 +1,5 @@
 ﻿{
-  "id": "coati",
+  "id": "coati-roux",
   "nom": "Coati roux",
   "nomScientifique": "Nasua nasua",
   "famille": "Procyonidae",
@@ -25,7 +25,7 @@
   "keywords": "coati roux museau long queue annelee brun foret groupe Amerique Sud",
   "photos": [
     {
-      "fichier": "images/mammals/20260725_coati.jpg",
+      "fichier": "images/mammals/20260725_coati-roux.jpg",
       "lieu": "Pairi Daiza",
       "date": "2026-07-25"
     }
