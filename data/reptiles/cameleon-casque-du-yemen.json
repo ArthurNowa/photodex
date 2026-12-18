@@ -1,4 +1,4 @@
-{
+﻿{
   "id": "cameleon-casque-du-yemen",
   "nom": "Caméléon casqué du Yémen",
   "nomScientifique": "Chamaeleo calyptratus",
@@ -21,5 +21,11 @@
   "habitat": "Zones sèches arborées, vallées, broussailles, jardins, arbustes et terrariums",
   "description": "Caméléon à grand casque, changeant de couleur selon l’état et la lumière.",
   "keywords": "cameleon casque yemen lezard vert jaune arbre yeux langue terrarium",
-  "photos": []
+  "photos": [
+    {
+      "fichier": "images/reptiles/20231222_cameleon-casque-du-yemen.jpg",
+      "lieu": "Pairi Daiza",
+      "date": "2023-12-22"
+    }
+  ]
 }
